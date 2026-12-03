@@ -274,7 +274,7 @@
                 "open_issues": 1,
                 "owner": "tucan9389",
                 "repo": "DepthPrediction-CoreML",
-                "stars": 138,
+                "stars": 137,
                 "topics": [
                   "coreml",
                   "depth-prediction",
@@ -422,7 +422,7 @@
                     "open_issues": 257,
                     "owner": "pytorch",
                     "repo": "examples",
-                    "stars": 24113,
+                    "stars": 24112,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:29:08.278Z"
@@ -512,7 +512,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:41:47.520Z",
+    "last_updated": "2026-12-03T09:12:08.016Z",
     "original_repository_info": {
       "archived": false,
       "description": "The challenge projects for Inferencing machine learning models on iOS",
@@ -524,7 +524,7 @@
       "open_issues": 12,
       "owner": "tucan9389",
       "repo": "awesome-ml-demos-with-ios",
-      "stars": 1293,
+      "stars": 1292,
       "topics": [
         "awesome",
         "coreml",
